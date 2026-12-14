@@ -25,6 +25,8 @@ python -m unittest -v
 
 Có thể dùng các mã đơn `DH1001` đến `DH1003` và mã sản phẩm `SP01` đến `SP03`. Chỉ nhập dữ liệu giả vì bản demo in cả câu hỏi và tham số công cụ.
 
+Chạy `python demo.py` để chạy ba câu mẫu và ghi lại [kết quả buổi 1](runs/buoi1.txt). Ba câu lần lượt tra đơn, kiểm tra sản phẩm hết hàng và hỏi phí giao hàng.
+
 ## Cách hoạt động
 
 Bản này chạy offline, mô phỏng quyết định của model bằng từ khóa và quy tắc, không gọi API. Mỗi lượt xử lý một yêu cầu.

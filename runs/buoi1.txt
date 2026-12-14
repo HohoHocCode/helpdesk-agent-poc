@@ -1,0 +1,15 @@
+Khách: Đơn DH1001 của số 000 000 0001 tới đâu rồi?
+Phân loại: {"intent":"order_status","order_id":"DH1001","phone":"0000000001"}
+Bước 1 | Gọi lookup_order {"order_id": "DH1001", "phone": "0000000001"}
+Kết quả: {"order_id": "DH1001", "status": "đang giao"}
+Bước 2 | Trả lời: Đơn DH1001 đang giao.
+
+Khách: Sổ chấm bi SP02 còn hàng không?
+Phân loại: {"intent":"stock","order_id":null,"phone":null}
+Bước 1 | Gọi lookup_stock {"sku": "SP02"}
+Kết quả: {"sku": "SP02", "name": "Sổ chấm bi", "quantity": 0}
+Bước 2 | Trả lời: Sổ chấm bi hiện đã hết hàng.
+
+Khách: Phí giao hàng của tiệm bao nhiêu?
+Phân loại: {"intent":"shipping_fee","order_id":null,"phone":null}
+Bước 1 | Trả lời: Tiệm tính phí giao hàng 20.000 đồng cho mỗi đơn.
